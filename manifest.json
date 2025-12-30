@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Prompt Locator",
+  "version": "1.0",
+  "description": "Easily locate and navigate to any chat prompt in ChatGPT",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://chat.openai.com/*", "https://chatgpt.com/*"],
+      "js": ["content-script.js"],
+      "css": ["content-styles.css"]
+    }
+  ]
+}

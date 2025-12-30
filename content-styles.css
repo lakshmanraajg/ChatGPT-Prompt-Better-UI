@@ -1,0 +1,18 @@
+/* Content styles injected into ChatGPT pages */
+/* Highlight animation for located prompts */
+
+@keyframes prompt-highlight-pulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.6);
+  }
+}
+
+.prompt-locator-highlight {
+  outline: 2px solid #06b6d4 !important;
+  outline-offset: 4px !important;
+  border-radius: 8px !important;
+  animation: prompt-highlight-pulse 1s ease-in-out 2 !important;
+}
